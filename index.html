@@ -105,7 +105,7 @@ function render(){
 }
 const kp=`<div class="kp">${[1,2,3,4,5,6,7,8,9,'00',0].map(n=>`<button type="button" data-k="${n}">${n}</button>`).join('')}<button type="button" data-k="x" aria-label="Apagar">${I.delete}</button></div>`;
 function obra(A){
- if(!passo)A.innerHTML=`<main class="w ob"><h1>Quanto você ganha por mês?</h1><p class="mut" style="font-size:16px">Some salário e outras rendas certas. Dá para mudar depois.</p><div class="f"></div><div class="am ${ob.v?'':'z'}" id="oam">${R(ob.v)}</div>${kp}<button class="pri" data-ob ${ob.v?'':'disabled'}>Continuar</button></main>`;
+ if(!passo)A.innerHTML=`<main class="w ob"><h1>Quanto você ganha por mês?</h1><p class="mut" style="font-size:16px">Some salário e outras rendas certas. Dá para mudar depois.</p><div class="f"></div><div class="am ${ob.v?'':'z'}" id="oam">${R(ob.v)}</div>${kp}<button class="pri" data-ob ${ob.v?'':'disabled'}>Continuar</button><button data-imp style="min-height:48px;font-weight:600;color:var(--mut);margin-top:4px">Já tenho uma cópia dos dados</button></main>`;
  else A.innerHTML=`<main class="w ob"><h1>Quais são suas contas fixas?</h1><p class="mut" style="font-size:16px">Toque e coloque o valor. Elas se repetem todo mês sozinhas.</p><div class="gr">${['aluguel','luz','agua','internet','cartao','parcela'].map(k=>{const f=S.fixas.filter(x=>x.cat===k);return`<button data-ofx="${k}" class="${f.length?'on':''}">${ic(k)}<span><b>${C[k][0]}</b><small>${f.length?R(f.reduce((s,x)=>s+vf(x,hm()),0)):'Adicionar'}</small></span></button>`}).join('')}</div><div class="f"></div><button class="pri" data-fim>${S.fixas.length?'Ver quanto posso gastar':'Pular por enquanto'}</button></main>`;
 }
 /* folhas */
