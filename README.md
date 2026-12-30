@@ -1,4 +1,4 @@
-# Minhas Finanças
+# Máximus Finanças
 
 Controle de gastos para celular: quanto ganho, quanto gasto e quanto ainda posso gastar no mês.
 
