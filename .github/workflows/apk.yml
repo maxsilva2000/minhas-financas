@@ -30,6 +30,6 @@ jobs:
           script: android/testa.sh
       - name: Guarda o resultado
         run: |
-          mkdir /tmp/r && cp android/saida/{sem-assinatura.apk,apksigner.jar} /tmp/r/ && cp android/saida/{*.png,log.txt,pid.txt} /tmp/r/ || true
+          mkdir /tmp/r && cp android/saida/{sem-assinatura.apk,apksigner.jar} /tmp/r/ && cp android/saida/{*.png,log.txt} /tmp/r/ || true
           cd /tmp/r && git init -q -b android-saida && git add -A && git -c user.name=bot -c user.email=bot@localhost commit -qm "Resultado"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" android-saida
