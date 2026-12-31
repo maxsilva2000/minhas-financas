@@ -3,7 +3,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Quanto ganho, quanto gasto e quanto ainda posso gastar no mês."><meta name="robots" content="noindex">
 <meta name="theme-color" content="#f3f3f6" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#0f1014" media="(prefers-color-scheme:dark)">
-<link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Máximus Finanças"><link rel="icon" href="icone-ma-192.png"><link rel="apple-touch-icon" href="icone-ma-192.png">
+<link rel="manifest" href="manifest.webmanifest"><meta name="apple-mobile-web-app-title" content="Máximus Finanças"><link rel="icon" href="icone-louro-192.png"><link rel="apple-touch-icon" href="icone-louro-192.png">
 <style>
 @font-face{font-family:Jakarta;src:url(fonte.woff2) format("woff2");font-weight:200 800;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#f3f3f6,#0f1014);--card:light-dark(#fff,#1b1d24);--ink:light-dark(#111318,#f5f5f7);--mut:light-dark(#646876,#a2a6b5);--line:light-dark(#e6e7ec,#2b2e38);--btn:light-dark(#111318,#f5f5f7);--bti:light-dark(#fff,#111318);--hero:#1f49d8;--hc:#fff;--ac:#ffc94a;--bad:light-dark(#c2331a,#ff9a85)}
@@ -101,7 +101,7 @@ function conta(m){const fx=fix(m),L=S.lanc.filter(l=>l.data.slice(0,7)===m),g=L.
 const ic=(k,x)=>`<span class="ic" style="background:${x?'#ffc94a':C[k][2]}">${I[x||C[k][1]]}</span>`;
 const li=l=>`<div class="it"><button class="m" data-lan="${esc(l.id)}">${ic(l.cat,l.t==='e'?'banknote':'')}<span><b>${esc(l.nome||(l.t==='e'?'Entrada':C[l.cat][0]))}</b><small>${l.data===hoje()?'Hoje':l.data.slice(8)+'/'+l.data.slice(5,7)}${l.nome&&l.t==='s'?' · '+C[l.cat][0]:''}</small></span><span class="v">${l.t==='e'?'+ ':''}${R(l.v)}</span></button></div>`;
 const fi=(x,full)=>{const at=!x.pg&&(mes<hm()||mes===hm()&&x.d<+hoje().slice(8)),f=x.f,tot=f.n?npar(f,mes):0,P=full===1&&f.n?parc(f):null;return`<div class="it ${x.pg?'pg':''}"><button class="ck" role="checkbox" aria-checked="${x.pg}" aria-label="${esc(f.nome||C[f.cat][0])}: paga" data-pg="${esc(f.id)}"><i>${I.check}</i></button><button class="m" data-fix="${esc(f.id)}"><span><b>${esc(f.nome||C[f.cat][0])}</b><small class="${at?'late':''}">${x.pg?'Paga':at?'Atrasada, venceu dia '+x.d:'Vence dia '+x.d}${tot&&!P?` · ${tot} de ${+f.n}`:''}</small>${P?`<small>Parcela ${tot} de ${+f.n}</small><i class="mb"><i style="width:${P.pg/f.n*100}%;background:#ffc94a"></i></i><small>${P.falta?`Pagas ${P.pg}. Faltam ${P.falta}: ${R(P.fv)}`:'Quitada'}</small>`:''}</span><span class="v">${R(x.v)}</span></button></div>`};
-const marca=`<div class="mk"><img src="logo-ma.png" alt="" width="52" height="52"><span>MÁXIMUS<b>FINANÇAS</b></span></div>`,cab=()=>`<div class="mes"><button data-mes="-1" aria-label="Mês anterior">${I['chevron-left']}</button><h1>${esc(nm(mes))}</h1><button data-mes="1" aria-label="Próximo mês">${I['chevron-right']}</button></div>`;
+const marca=`<div class="mk"><img src="logo-louro.png" alt="" width="52" height="52"><span>MÁXIMUS<b>FINANÇAS</b></span></div>`,cab=()=>`<div class="mes"><button data-mes="-1" aria-label="Mês anterior">${I['chevron-left']}</button><h1>${esc(nm(mes))}</h1><button data-mes="1" aria-label="Próximo mês">${I['chevron-right']}</button></div>`;
 function render(){
  const A=$('#app');$('nav').hidden=!S.pronto;if(!S.pronto){obra(A);return}
  document.querySelectorAll('nav [data-tab]').forEach(b=>b.dataset.tab===tab?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
@@ -131,7 +131,7 @@ function render(){
   if(k.length)h+=`<h2>Maiores gastos</h2><div class="lst">${k.map((x,n)=>`<div class="it"><button class="m" data-vcat="${x}">${ic(x)}<span><b>${n+1}º ${C[x][0]}</b><small>${R(T[x])}</small><i class="mb"><i style="width:${T[x]/c.des*100}%;background:${C[x][2]}"></i></i></span><span class="pc">${pc(T[x]).replace('<','&lt;')}</span>${I['chevron-right']}</button></div>`).join('')}</div>`;
   h+=`<h2>${k.length?'Categorias sem gastos':'Toque para lançar'}</h2><div class="zc">${zero.map(x=>`<button data-lcat="${x}">${ic(x)}${C[x][0]}</button>`).join('')}</div>`;
   h+=`<h2>Lançamentos do mês</h2>`+(u.length?`<div class="lst">${u.map(li).join('')}</div>`:`<div class="emp"><b>Nada lançado em ${esc(nm(mes).toLowerCase())}</b><p>Toque no + para lançar um gasto ou uma entrada.</p></div>`)}
- if(tab==='aju')h=`<div class="capa"><img src="logo-ma.png" alt="" width="104" height="104"><span>MÁXIMUS<b>FINANÇAS</b></span></div>
+ if(tab==='aju')h=`<div class="capa"><img src="logo-louro.png" alt="" width="104" height="104"><span>MÁXIMUS<b>FINANÇAS</b></span></div>
   <h2>Quanto eu ganho</h2><button class="gan" data-ren>${ic('','banknote')}<span><b>${R(em(S.renda,hm()))}</b><small>por mês</small></span><em>Mudar</em></button>
   <h2>Quanto quero guardar</h2><section class="res"><p class="mut" id="rfr"></p>
    <div class="rin"><label>Porcentagem<span><input id="rpc" inputmode="decimal" autocomplete="off" maxlength="5"><b>%</b></span></label><i>=</i><label>Em dinheiro<span><b>R$</b><input id="rrs" inputmode="decimal" autocomplete="off" maxlength="12"></span></label></div>
