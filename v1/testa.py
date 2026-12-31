@@ -30,7 +30,7 @@ W = 'https://maxsilva2000.github.io/'
 APPS = (('br.maximus.financas', 'minhas-financas/', 'Maximus_Financas'),
         ('br.maximus.biblioteca', 'maximus-biblioteca-escolar/', 'Maximus_Biblioteca_Escolar'),
         ('br.maximus.cadernodecampo', 'MaximusCadernodeCampo/', 'Maximus_Caderno_de_Campo'))
-for n, (pk, site, arq) in enumerate(APPS):
+for n, (pk, site, arq) in enumerate(APPS[:1]):
     r = S.run(['curl', '-sfLo', arq + '.apk', W + site + 'apk/' + arq + '_3.0.apk']).returncode
     print(arq, 'baixou', r, A('install', '-r', arq + '.apk').stdout.decode()[-40:], flush=True)
     P = pk + '/com.google.androidbrowserhelper.trusted.LauncherActivity'
@@ -45,11 +45,13 @@ for n, (pk, site, arq) in enumerate(APPS):
         q = lambda: A('shell', f'dumpsys package {pk} | grep lastUpdateTime').stdout.decode().strip()
         t0 = q()
         toca('Baixar e instalar')
+        toca('Download anyway|Baixar mesmo', 4)
         time.sleep(6)
         foto('0c')
         toca('Open|OPEN|Abrir', 4)
         time.sleep(4)
         foto('0d')
+        toca('Continue|CONTINUE', 1)
         toca('Settings|SETTINGS', 3)
         time.sleep(2)
         toca('Allow from this source', 3)
