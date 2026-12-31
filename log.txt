@@ -1,0 +1,11 @@
+Maximus_Financas baixou 0 Performing Streamed Install
+Success
+
+tocou Baixar e instalar
+tocou Download anyway|Baixar mesmo
+tocou Open|OPEN|Abrir
+NAO ACHOU Continue|CONTINUE
+NAO ACHOU Settings|SETTINGS
+NAO ACHOU Allow from this source
+NAO ACHOU Update|UPDATE
+antes lastUpdateTime=2026-12-31 02:13:28 | depois lastUpdateTime=2026-12-31 02:13:28
