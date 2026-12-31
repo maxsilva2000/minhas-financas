@@ -1,0 +1,395 @@
+[36m[1mi  emulators:[22m[39m Starting emulators: auth, firestore
+[36m[1mi  emulators:[22m[39m Detected demo project ID "demo-cad", emulated services will use a demo configuration and attempts to access non-emulated services for this project will fail.
+[33m[1m⚠ [22m[39m It appears you are running in a CI environment. You can avoid downloading the Firestore Emulator repeatedly by caching the /home/runner/.cache/firebase/emulators directory.
+[36m[1mi  firestore:[22m[39m downloading cloud-firestore-emulator-v1.19.8.jar...
+
+[36m[1mi  firestore:[22m[39m Firestore Emulator logging to [1mfirestore-debug.log[22m
+[32m[1m✔  firestore:[22m[39m Firestore Emulator UI websocket is running on 9150.
+[36m[1mi [22m[39m Running script: [1mpython3 testa.py[22m
+CSP real [] True
+ok   página real abre com a proteção ligada 
+ok   antes de organizar, professora espera MÁXIMUS
+ASSESSORIA ACADÊMICA
+Caderno de Campo
+O aplicativo está terminando uma atualização de segurança. Peça ao administrador para abrir o aplicativo uma vez e tente de novo.
+Nenhuma conta cadastrada
+ok   admin vê todos os alunos []
+ok   organizado {'quando': 1798686495245, 'alunos': 4}
+ok   caixa da Ana só tem a Ana 
+ok   sem dono fica com o admin 
+ok   fotos copiadas 
+ok   banco antigo intacto 
+ok   admin vê contas e chave 
+ok   admin não perde o acesso 
+ok   chave no cofre do admin e fora do lugar antigo 
+ok   Ana só vê o dela []
+ok   foto do aluno aparece 
+ok   Ana não recebe a chave 
+ok   campo dela vazio 
+ok   Ana guarda a própria 
+ok   Ana cadastra aluno []
+ok   admin recebe na hora 
+ok   aviso chega 
+ok   admin lê mensagens 
+ok   resposta gravada sem perder alunos 
+ok   troca de professor leva dados e foto 
+ok   sair limpa o aparelho ['firebase-heartbeat-database']
+ok   Ana entra de novo 
+ok   continua conectada []
+ok   revogar desconecta na hora 
+ok   pen@t.com barrada MÁXIMUS
+ASSESSORIA ACADÊMICA
+Caderno de Campo
+Sua conta ainda está aguardando aprovação do administrador. Procure o administrador para liberar seu acesso.
+Nenhuma conta cadastrada ainda? Crie sua primeira conta.
+Professor/Auxiliar
+Administrador
+E-mail
+Senha
+👁
+Lembrar meu usuário neste aparelho
+Entra
+ok   ven@t.com barrada MÁXIMUS
+ASSESSORIA ACADÊMICA
+Caderno de Campo
+Sua assinatura venceu (30 dias a partir do último pagamento). Realize um novo pagamento pelo Mercado Pago e avise o administrador para renovar seu acesso.
+Nenhuma conta cadastrada ainda? Crie sua primeira conta.
+Professor/Auxiliar
+Administrador
+E-mail
+Se
+ok   ana@t.com barrada MÁXIMUS
+ASSESSORIA ACADÊMICA
+Caderno de Campo
+Sua assinatura venceu (30 dias a partir do último pagamento). Realize um novo pagamento pelo Mercado Pago e avise o administrador para renovar seu acesso.
+Nenhuma conta cadastrada ainda? Crie sua primeira conta.
+Professor/Auxiliar
+Administrador
+E-mail
+Se
+ok   cadastro sem opção de administrador 
+ok   cadastro funciona MÁXIMUS
+ASSESSORIA ACADÊMICA
+🎉 Conta criada!
+Faltam só 2 passos rápidos para liberar seu acesso.
+DETALHES DA ASSINATURA
+R$ 29,90
+por mês
+🔄 Renovação: a cada 30 dias, a contar da data do pagamento
+💳 Fo[]
+ok   admin vê o pedido 
+ok   aprovada entra vazia MÁXIMUS
+Caderno de Campo
+Hoje
+Calendário letivo
+Novo aluno
+EMEB Prof. Evânia Rodrigues Da Silva (Caic)
+Nenhum aluno encontrado.
+Minha chave de IA
+Instalar aplicativo
+Sala de Leitura
+Couro e Ouro
+Preto
+erros admin []
+ok   admin sem erro de tela 
+ok   negado: sem login lê kv/caderno-de-campo:data 403
+ok   negado: sem login lê kv/foto:a1 403
+ok   negado: sem login lê cadernos/BIA 403
+ok   negado: sem login lê cadernos/BIA/fotos/dia-e2 403
+ok   negado: sem login lê cadernos 403
+ok   negado: sem login lê users 403
+ok   negado: sem login lê users/BIA 403
+ok   negado: sem login lê kv 403
+ok   negado: sem login lê chaves/ADM 403
+ok   negado: sem login lê chaves/BIA 403
+ok   negado: sem login lê meta/ia 403
+ok   negado: sem login lê meta/compartimentos 403
+ok   negado: sem login grava kv/caderno-de-campo:data 403
+ok   negado: sem login grava cadernos/BIA 403
+ok   negado: sem login grava cadernos/BIA/fotos/z 403
+ok   negado: sem login grava meta/publico 403
+ok   negado: sem login grava meta/ia 403
+ok   negado: sem login grava chaves/BIA 403
+ok   negado: sem login grava qualquer/x 403
+ok   negado: sem login apaga aluno alheio 403
+ok   negado: sem login apaga conta 403
+ok   negado: PEN lê kv/caderno-de-campo:data 403
+ok   negado: PEN lê kv/foto:a1 403
+ok   negado: PEN lê cadernos/BIA 403
+ok   negado: PEN lê cadernos/BIA/fotos/dia-e2 403
+ok   negado: PEN lê cadernos 403
+ok   negado: PEN lê users 403
+ok   negado: PEN lê users/BIA 403
+ok   negado: PEN lê kv 403
+ok   negado: PEN lê chaves/ADM 403
+ok   negado: PEN lê chaves/BIA 403
+ok   negado: PEN lê meta/ia 403
+ok   negado: PEN lê meta/compartimentos 403
+ok   negado: PEN grava kv/caderno-de-campo:data 403
+ok   negado: PEN grava cadernos/BIA 403
+ok   negado: PEN grava cadernos/BIA/fotos/z 403
+ok   negado: PEN grava meta/publico 403
+ok   negado: PEN grava meta/ia 403
+ok   negado: PEN grava chaves/BIA 403
+ok   negado: PEN grava qualquer/x 403
+ok   negado: PEN apaga aluno alheio 403
+ok   negado: PEN apaga conta 403
+ok   negado: VEN lê kv/caderno-de-campo:data 403
+ok   negado: VEN lê kv/foto:a1 403
+ok   negado: VEN lê cadernos/BIA 403
+ok   negado: VEN lê cadernos/BIA/fotos/dia-e2 403
+ok   negado: VEN lê cadernos 403
+ok   negado: VEN lê users 403
+ok   negado: VEN lê users/BIA 403
+ok   negado: VEN lê kv 403
+ok   negado: VEN lê chaves/ADM 403
+ok   negado: VEN lê chaves/BIA 403
+ok   negado: VEN lê meta/ia 403
+ok   negado: VEN lê meta/compartimentos 403
+ok   negado: VEN grava kv/caderno-de-campo:data 403
+ok   negado: VEN grava cadernos/BIA 403
+ok   negado: VEN grava cadernos/BIA/fotos/z 403
+ok   negado: VEN grava meta/publico 403
+ok   negado: VEN grava meta/ia 403
+ok   negado: VEN grava chaves/BIA 403
+ok   negado: VEN grava qualquer/x 403
+ok   negado: VEN apaga aluno alheio 403
+ok   negado: VEN apaga conta 403
+ok   negado: ANA lê kv/caderno-de-campo:data 403
+ok   negado: ANA lê kv/foto:a1 403
+ok   negado: ANA lê cadernos/BIA 403
+ok   negado: ANA lê cadernos/BIA/fotos/dia-e2 403
+ok   negado: ANA lê cadernos 403
+ok   negado: ANA lê users 403
+ok   negado: ANA lê users/BIA 403
+ok   negado: ANA lê kv 403
+ok   negado: ANA lê chaves/ADM 403
+ok   negado: ANA lê chaves/BIA 403
+ok   negado: ANA lê meta/ia 403
+ok   negado: ANA lê meta/compartimentos 403
+ok   negado: ANA grava kv/caderno-de-campo:data 403
+ok   negado: ANA grava cadernos/BIA 403
+ok   negado: ANA grava cadernos/BIA/fotos/z 403
+ok   negado: ANA grava meta/publico 403
+ok   negado: ANA grava meta/ia 403
+ok   negado: ANA grava chaves/BIA 403
+ok   negado: ANA grava qualquer/x 403
+ok   negado: ANA apaga aluno alheio 403
+ok   negado: ANA apaga conta 403
+ok   negado: sem login lê meta/publico 403
+ok   negado: sem login lê meta/ia 403
+ok   negado: sem login lê cadernos/sem login 403
+ok   negado: PEN lê meta/publico 403
+ok   negado: PEN lê meta/ia 403
+ok   negado: PEN lê cadernos/PEN 403
+ok   negado: VEN lê meta/publico 403
+ok   negado: VEN lê meta/ia 403
+ok   negado: VEN lê cadernos/VEN 403
+ok   negado: pendente grava o próprio caderno 403
+ok   negado: Ana vira admin 403
+ok   negado: vencida se renova 403
+ok   negado: pendente se aprova 403
+ok   Ana pede cancelamento 
+ok   negado: cadastro admin 403
+ok   negado: cadastro ativo 403
+ok   negado: cadastro gestor 403
+ok   negado: cadastro com pagamento 403
+ok   negado: cadastro com e-mail alheio 403
+ok   negado: cadastro com campo extra 403
+ok   cadastro normal 
+ok   negado: admin altera o banco antigo 403
+ok   negado: admin se rebaixa 403
+ok   negado: admin se apaga 403
+ok   admin lê tudo 
+ok   negado: admin lê chave de professora 403
+ok   banco antigo intacto no fim 
+ok   regras da biblioteca válidas {
+}
+
+ok   negado: ALU lista convites 403
+ok   negado: ALU lista convites da escola 403
+ok   negado: ALU lê chave 403
+ok   negado: ALU lista usuários 403
+ok   negado: AUX lista convites 403
+ok   negado: AUX lista convites da escola 403
+ok   negado: AUX lê chave 403
+ok   negado: AUX lista usuários 403
+ok   negado: PDB lista convites 403
+ok   negado: PDB lista convites da escola 403
+ok   negado: PDB lê chave 403
+ok   negado: PDB lista usuários 403
+ok   negado: ALU lê alunos 403
+ok   negado: ALU grava catálogo 403
+ok   negado: ALU grava obra 403
+ok   negado: PDB lê alunos 403
+ok   negado: PDB grava catálogo 403
+ok   negado: PDB grava obra 403
+ok   negado: pendente lê acervo 403
+ok   negado: admin A lê chave B 403
+ok   negado: admin A lista convites B 403
+ok   negado: admin A cria convite para B 403
+ok   negado: admin A lê alunos B 403
+ok   negado: admin A leva auxiliar para B 403
+ok   negado: admin A muda papel para dev 403
+ok   negado: chave na configuração 403
+ok   negado: capa com código 403
+ok   negado: auxiliar se promove 403
+ok   negado: sem login lê usuários 403
+ok   negado: novo já aprovado 403
+ok   negado: novo admin de escola existente 403
+ok   negado: novo com convite de outra 403
+ok   negado: novo com e-mail alheio 403
+ok   negado: novo cria biblioteca alheia 403
+ok   confere um convite 
+ok   novo com convite certo 
+ok   abre biblioteca nova 
+ok   negado: pendente lê a própria chave 403
+ok   admin A normal 
+ok   auxiliar normal 
+ok   aluno normal 
+ok   dev vê tudo 
+AVISO  · 1 aluno(s) · 0 empréstimo(s)
+Abrir
+Por pessoa
+esc-b
+1 título(s) · 1 aluno(s) · 0 empréstimo(s)
+Abrir
+Por pessoa
+n
+0 título(s) · 0 aluno(s) · 0 empréstimo(s)
+Abrir
+Por pessoa
+Atualizar
+Gerenciar
+Início
+Acervo
+Cadastrar
+Empréstimos
+Alunos
+Relatórios [(200, 'http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=AIzaSyAXi139DY54-yv5gpEB_r62ut-i'), (200, 'http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1/accounts:lookup?key=AIzaSyAXi139DY54-yv5gpEB_r62ut-iR3n6Kv4'), ('http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def', 'net::ERR_ABORTED'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def')]
+maximocontato1@gmail.com [] entrou
+ok   biblioteca dev vê a própria chave []
+ok   biblioteca dev sem erro []
+AVISO imos
+Alunos
+Relatórios
+Pedidos dos alunos
+Completar fichas
+0 livros sem autor e 2 sem sinopse
+Na estante
+Conto
+1
+Sem categoria
+1
+
+Suas maiores categorias. Toque em uma lombada para ver os livros.
+
+Início
+Acervo
+Cadastrar
+Empréstimos
+Alunos
+Relatórios [(200, 'http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=AIzaSyAXi139DY54-yv5gpEB_r62ut-i'), (200, 'http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1/accounts:lookup?key=AIzaSyAXi139DY54-yv5gpEB_r62ut-iR3n6Kv4'), ('http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def', 'net::ERR_ABORTED'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def')]
+ada@t.com [] entrou
+ok   biblioteca admin vê a própria chave []
+ok   admin troca a chave 12.31-25
+Títulos
+2
+Exemplares
+2
+Organizar numeração
+Próximo registro
+00003
+Leitura de código pela câmera
+leitor alternativo, carregado da internet
+Início
+Acervo
+Cadastrar
+Empréstimos
+Alunos
+Relatórios
+ok   biblioteca admin sem erro []
+AVISO ela câmera
+Pesquisar livro
+Escanear etiqueta
+Empréstimos
+Alunos
+Relatórios
+Pedidos dos alunos
+Na estante
+Conto
+1
+Sem categoria
+1
+
+Suas maiores categorias. Toque em uma lombada para ver os livros.
+
+Início
+Acervo
+Cadastrar
+Empréstimos
+Alunos
+Relatórios [(200, 'http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=AIzaSyAXi139DY54-yv5gpEB_r62ut-i'), (200, 'http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1/accounts:lookup?key=AIzaSyAXi139DY54-yv5gpEB_r62ut-iR3n6Kv4'), ('http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def', 'net::ERR_ABORTED'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def')]
+aux@t.com [] entrou
+ok   biblioteca aux não vê chave []Ajustes
+Voltar
+Sua conta
+Nome
+AUX
+E-mail
+aux@t.com
+Perfil
+Auxiliar
+Código da biblioteca
+ESC-A
+
+Passe
+ok   biblioteca aux sem erro []
+AVISO justes
+MÁXIMUS
+BIBLIOTECA ESCOLAR
+esc-a
+Olá, ALU
+E
+Você tem 1 pedido(s) aguardando a bibliotecária.
+Ver meus pedidos
+Todos
+Conto
+Livro esc-a
+Livro esc-a
+A
+Conto
+Disponível
+Pedir emprestado
+t
+t
+B
+Disponível
+Pedir emprestado
+Catálogo
+Meus pedidos
+Conta [(200, 'http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1/accounts:signInWithPassword?key=AIzaSyAXi139DY54-yv5gpEB_r62ut-i'), (200, 'http://127.0.0.1:9099/identitytoolkit.googleapis.com/v1/accounts:lookup?key=AIzaSyAXi139DY54-yv5gpEB_r62ut-iR3n6Kv4'), ('http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def', 'net::ERR_ABORTED'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def'), (200, 'http://127.0.0.1:8080/google.firestore.v1.Firestore/Listen/channel?VER=8&database=projects%2Fdemo-cad%2Fdatabases%2F(def')]
+alu@t.com [] entrou
+ok   biblioteca aluno não vê chave []Ajustes
+Voltar
+Sua conta
+Nome
+ALU
+E-mail
+alu@t.com
+Escola
+E
+Turma
+Turno
+Sair da conta
+Avisos
+
+Receba
+ok   biblioteca aluno sem erro []
+FALHAS []
+[32m[1m✔ [22m[39m Script exited successfully (code 0)
+[36m[1mi  emulators:[22m[39m Shutting down emulators.
+[36m[1mi  firestore:[22m[39m Stopping Firestore Emulator
+[36m[1mi  auth:[22m[39m Stopping Authentication Emulator
+[36m[1mi  hub:[22m[39m Stopping emulator hub
+[36m[1mi  logging:[22m[39m Stopping Logging Emulator
