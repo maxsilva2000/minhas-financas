@@ -1,1 +1,2 @@
-android/saida/
+android/.gradle/
+android/**/build/

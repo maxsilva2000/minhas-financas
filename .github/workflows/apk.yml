@@ -12,14 +12,15 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-java@v4
         with: {distribution: temurin, java-version: 17}
-      - run: android/monta.sh
-      - name: Assinatura só para o teste
-        run: |
-          cd android/saida
+      - uses: gradle/actions/setup-gradle@v4
+        with: {gradle-version: "8.10.2"}
+      - run: cd android && gradle --no-daemon -q :app:assembleRelease
+      - run: |
+          B=$(ls -d $ANDROID_HOME/build-tools/3[4-6].* | sort -V | tail -1)
+          $B/zipalign -f -p 4 android/app/build/outputs/apk/release/app-release-unsigned.apk pronto.apk
           keytool -genkeypair -keystore t.jks -storepass teste123 -keypass teste123 -alias t -keyalg RSA -validity 30 -dname CN=teste
-          java -jar apksigner.jar sign --ks t.jks --ks-pass pass:teste123 --out teste.apk sem-assinatura.apk
-          java -jar apksigner.jar verify --verbose teste.apk
-          for p in b:maximus-biblioteca-escolar c:maximuscadernodecampo; do git clone -q --depth 1 -b android-saida https://github.com/maxsilva2000/${p#*:} x_${p%%:*}; $(ls -d $ANDROID_HOME/build-tools/3[4-6].* | sort -V | tail -1)/zipalign -f -p 4 x_${p%%:*}/sem-assinatura.apk ${p%%:*}0.apk; java -jar apksigner.jar sign --ks t.jks --ks-pass pass:teste123 --out ${p%%:*}.apk ${p%%:*}0.apk; done
+          $B/apksigner sign --ks t.jks --ks-pass pass:teste123 --out t1.apk v1/v1.apk
+          $B/apksigner sign --ks t.jks --ks-pass pass:teste123 --out t2.apk pronto.apk
       - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - uses: reactivecircus/android-emulator-runner@v2
         continue-on-error: true
@@ -28,9 +29,8 @@ jobs:
           arch: x86_64
           target: google_apis
           profile: pixel_6
-          script: android/testa.sh
-      - name: Guarda o resultado
-        run: |
-          mkdir /tmp/r && cp android/saida/{sem-assinatura.apk,apksigner.jar,b0.apk,c0.apk} /tmp/r/ && cp android/saida/{*.png,log.txt} /tmp/r/ || true
+          script: bash v1/testa.sh
+      - run: |
+          mkdir /tmp/r && cp pronto.apk /tmp/r/sem-assinatura.apk; cp *.png log.txt /tmp/r/ || true
           cd /tmp/r && git init -q -b android-saida && git add -A && git -c user.name=bot -c user.email=bot@localhost commit -qm "Resultado"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" android-saida
