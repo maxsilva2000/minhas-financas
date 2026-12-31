@@ -202,7 +202,7 @@ document.addEventListener('click',async e=>{if(e.target.id==='sh')return fecha()
  else if('ob'in d){poe(S.renda,hm(),ob.v);passo=1;grava();scrollTo(0,0)}else if('fim'in d){S.pronto=true;tab='ini';mes=hm();grava();scrollTo(0,0);try{navigator.storage?.persist?.()}catch{}}
  else if('zera'in d)abre({k:'zera'});else if('zsim'in d){S=novoS();passo=0;ob={v:0};mes=hm();grava();fecha()}
  else if('undo'in d){$('#to').hidden=true;und?.()}else if('inst'in d&&inst){const p=inst;inst=null;p.prompt();render()}
- else if('bak'in d){const n=`minhas-financas-${hoje()}.json`,a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);toast('Cópia salva em Downloads')}else if('imp'in d)$('#arq').click()});
+ else if('bak'in d){const n=`minhas-financas-${hoje()}.json`,a=document.createElement('a');if(window.Nativo){Nativo.salvar(n,JSON.stringify(S));return}a.href=URL.createObjectURL(new Blob([JSON.stringify(S)],{type:'application/json'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);toast('Cópia salva em Downloads')}else if('imp'in d)$('#arq').click()});
 function edF(f){const m=S.pronto?mes:hm();abre({par:f.n?'1':'',n:f.n||'',pg:f.n?Math.max(0,npar(f,m)-1):'',k:'fix',id:f.id,cat:f.cat,nome:f.nome,dia:f.dia,v:vf(f,m),so:['luz','agua','cartao'].includes(f.cat)&&S.pronto?'1':'',zer:1})}
 $('#arq').addEventListener('change',async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const o=JSON.parse(await f.text());if(!bom(o))throw 0;muda(()=>{S=norm(o);S.pronto=true},'Cópia restaurada')}catch{toast('Esse arquivo não é uma cópia deste app')}});
 addEventListener('keydown',e=>{if(e.key==='Escape')return fecha();if(e.target.tagName==='INPUT'||!(sh&&$('#am')||!S.pronto&&!passo))return;if(/^\d$/.test(e.key))tecla(e.key);else if(e.key==='Backspace')tecla('x')});
@@ -211,5 +211,5 @@ const selo=()=>{try{const n=S.pronto?atras().length:0;(n?navigator.setAppBadge?.
 let dv=hoje();document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!sh&&hoje()!==dv){if(mes===dv.slice(0,7))mes=hm();dv=hoje();render()}});
 addEventListener('storage',e=>{if(e.key===KEY&&e.newValue&&!sh){try{const o=JSON.parse(e.newValue);if(bom(o)){S=norm(o);render()}}catch{}}});
 if(!S.pronto&&S.renda.length)passo=1;if(history.state?.s)history.replaceState(null,'');render();if(falha)toast('Este navegador não deixa salvar dados');
-if('serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
+if(!window.Nativo&&'serviceWorker'in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
 </script></body></html>
