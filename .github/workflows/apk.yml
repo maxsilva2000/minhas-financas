@@ -16,21 +16,6 @@ jobs:
         with: {gradle-version: "8.10.2"}
       - run: cd android && gradle --no-daemon -q :app:assembleRelease
       - run: |
-          B=$(ls -d $ANDROID_HOME/build-tools/3[4-6].* | sort -V | tail -1)
-          $B/zipalign -f -p 4 android/app/build/outputs/apk/release/app-release-unsigned.apk pronto.apk
-          keytool -genkeypair -keystore t.jks -storepass teste123 -keypass teste123 -alias t -keyalg RSA -validity 30 -dname CN=teste
-          $B/apksigner sign --ks t.jks --ks-pass pass:teste123 --out t1.apk v1/v1.apk
-          $B/apksigner sign --ks t.jks --ks-pass pass:teste123 --out t2.apk pronto.apk
-      - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
-      - uses: reactivecircus/android-emulator-runner@v2
-        continue-on-error: true
-        with:
-          api-level: 34
-          arch: x86_64
-          target: google_apis
-          profile: pixel_6
-          script: bash v1/testa.sh
-      - run: |
-          mkdir /tmp/r && cp pronto.apk /tmp/r/sem-assinatura.apk; cp *.png log.txt /tmp/r/ || true
+          mkdir /tmp/r && cp android/app/build/outputs/apk/release/app-release-unsigned.apk /tmp/r/sem-assinatura.apk
           cd /tmp/r && git init -q -b android-saida && git add -A && git -c user.name=bot -c user.email=bot@localhost commit -qm "Resultado"
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" android-saida
