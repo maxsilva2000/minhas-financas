@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR"><head><meta charset="utf-8"><title>Máximus Finanças</title>
+<script src="atualiza.js" data-v="2026.12.30-1" data-cor="#1539b0"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="description" content="Quanto ganho, quanto gasto e quanto ainda posso gastar no mês."><meta name="robots" content="noindex">
 <meta name="theme-color" content="#f3f3f6" media="(prefers-color-scheme:light)"><meta name="theme-color" content="#0f1014" media="(prefers-color-scheme:dark)">
@@ -138,7 +139,7 @@ function render(){
    <div class="rin"><label>Porcentagem<span><input id="rpc" inputmode="decimal" autocomplete="off" maxlength="5"><b>%</b></span></label><i>=</i><label>Em dinheiro<span><b>R$</b><input id="rrs" inputmode="decimal" autocomplete="off" maxlength="12"></span></label></div>
    <div class="rsl"><button data-pas="-0.1" aria-label="Diminuir 0,1%">−</button><input id="rsl" type="range" min="0" max="60" step="0.1" aria-label="Quanto guardar, em porcentagem"><button data-pas="0.1" aria-label="Aumentar 0,1%">+</button></div>
    <div class="rb" id="rb"></div><div class="rl"><div><i style="background:#ff8a7a"></i>Despesas<b id="r1"></b></div><div><i style="background:#ffc94a"></i>Guardar<b id="r2"></b></div><div><i style="background:#8ee3a1"></i><span id="r3l"></span><b id="r3"></b></div></div></section>
-  <h2>Meus dados</h2><div class="lst op">${inst?op('data-inst','smartphone','#8fd9e8','Instalar no celular','Deixa o ícone na tela inicial'):''}${op('data-bak','download','#8ee3a1','Salvar uma cópia','Guarda seus dados em Downloads')}${op('data-imp','upload','#b9a5ff','Restaurar cópia','Traz os dados de um arquivo salvo')}${op('data-zera','trash-2','#ff9f9f','Apagar tudo','Zera o app e começa de novo')}</div><p class="mut" style="margin-top:14px">Seus dados ficam só neste celular. Salve uma cópia de vez em quando.</p>`;
+  <h2>Meus dados</h2><div class="lst op">${inst?op('data-inst','smartphone','#8fd9e8','Instalar no celular','Deixa o ícone na tela inicial'):''}${op('data-bak','download','#8ee3a1','Salvar uma cópia','Guarda seus dados em Downloads')}${op('data-imp','upload','#b9a5ff','Restaurar cópia','Traz os dados de um arquivo salvo')}${op('data-zera','trash-2','#ff9f9f','Apagar tudo','Zera o app e começa de novo')}</div><p class="mut" style="margin-top:14px">Seus dados ficam só neste celular. Salve uma cópia de vez em quando.</p><p class="mut" style="margin-top:14px;text-align:center">${esc(window.MX?MX.texto():'')}</p>`;
  A.innerHTML=`<main class="w">${h}</main>`;if(tab==='aju')resv();
 }
 const op=(d,i,c,t,x)=>`<div class="it"><button class="m" ${d}><span class="ic" style="background:${c}">${I[i]}</span><span><b>${t}</b><small>${x}</small></span>${I['chevron-right']}</button></div>`;
