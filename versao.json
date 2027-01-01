@@ -1,7 +1,7 @@
 {
- "app": "2027.01.01-8",
+ "app": "2027.01.01-9",
  "apk": 31,
  "arquivo": "apk/Maximus_Financas_3.1.apk",
- "novidades": "Nova parte Me devem: anote quem pegou dinheiro emprestado, quanto já pagou e quando.",
+ "novidades": "Em Me devem, agora dá para dividir o empréstimo em parcelas e ver quais já foram pagas.",
  "novidadesApk": "Visual claro também nas barras do celular."
 }
